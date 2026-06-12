@@ -1,0 +1,424 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Company Brain",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "General",
+        "icon": "house",
+        "groups": [
+          {
+            "group": "Welcome",
+            "pages": [
+              "general/welcome/overview",
+              "general/welcome/company-overview",
+              "general/welcome/onboarding-checklist",
+              "general/welcome/first-week",
+              "general/welcome/tools-and-access"
+            ]
+          },
+          {
+            "group": "Announcements",
+            "pages": [
+              "general/announcements/overview",
+              "general/announcements/all-hands",
+              "general/announcements/product-updates"
+            ]
+          },
+          {
+            "group": "Workday",
+            "pages": [
+              "general/workday/overview",
+              "general/workday/time-off",
+              "general/workday/expenses",
+              "general/workday/benefits-and-payroll",
+              "general/workday/it-and-equipment"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Company Direction",
+        "icon": "compass",
+        "groups": [
+          {
+            "group": "Company Direction",
+            "pages": ["company-direction/overall"]
+          },
+          {
+            "group": "By Department",
+            "pages": [
+              "company-direction/engineering",
+              "company-direction/marketing",
+              "company-direction/design",
+              "company-direction/product",
+              "company-direction/sales",
+              "company-direction/operations",
+              "company-direction/support",
+              "company-direction/recruiting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Departments",
+        "icon": "users",
+        "menu": [
+          {
+            "item": "Engineering",
+            "icon": "code",
+            "groups": [
+              {
+                "group": "Engineering",
+                "pages": [
+                  "departments/engineering/overview",
+                  "departments/engineering/team",
+                  "departments/engineering/architecture",
+                  "departments/engineering/projects",
+                  "departments/engineering/runbooks",
+                  "departments/engineering/oncall"
+                ]
+              }
+            ]
+          },
+          {
+            "item": "Marketing",
+            "icon": "megaphone",
+            "groups": [
+              {
+                "group": "Marketing",
+                "pages": [
+                  "departments/marketing/overview",
+                  "departments/marketing/campaigns",
+                  "departments/marketing/brand-and-messaging",
+                  "departments/marketing/content"
+                ]
+              }
+            ]
+          },
+          {
+            "item": "Design",
+            "icon": "pen-ruler",
+            "groups": [
+              {
+                "group": "Design",
+                "pages": [
+                  "departments/design/overview",
+                  "departments/design/design-system",
+                  "departments/design/process"
+                ]
+              }
+            ]
+          },
+          {
+            "item": "Product",
+            "icon": "cube",
+            "groups": [
+              {
+                "group": "Product",
+                "pages": [
+                  "departments/product/overview",
+                  "departments/product/roadmap",
+                  "departments/product/specs",
+                  "departments/product/research"
+                ]
+              }
+            ]
+          },
+          {
+            "item": "Sales",
+            "icon": "chart-line",
+            "groups": [
+              {
+                "group": "Sales",
+                "pages": [
+                  "departments/sales/overview",
+                  "departments/sales/playbook",
+                  "departments/sales/pipeline"
+                ]
+              }
+            ]
+          },
+          {
+            "item": "Operations",
+            "icon": "gear",
+            "groups": [
+              {
+                "group": "Operations",
+                "pages": [
+                  "departments/operations/overview",
+                  "departments/operations/finance",
+                  "departments/operations/legal",
+                  "departments/operations/vendors"
+                ]
+              }
+            ]
+          },
+          {
+            "item": "Support",
+            "icon": "headset",
+            "groups": [
+              {
+                "group": "Support",
+                "pages": [
+                  "departments/support/overview",
+                  "departments/support/playbook",
+                  "departments/support/escalations"
+                ]
+              }
+            ]
+          },
+          {
+            "item": "Recruiting",
+            "icon": "user-plus",
+            "groups": [
+              {
+                "group": "Recruiting",
+                "pages": [
+                  "departments/recruiting/overview",
+                  "departments/recruiting/pipeline",
+                  "departments/recruiting/interview-process"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "People",
+        "icon": "address-book",
+        "groups": [
+          {
+            "group": "People",
+            "pages": ["people/overview"]
+          },
+          {
+            "group": "Engineering",
+            "pages": [
+              "people/engineering/overview",
+              {
+                "group": "Jordan Rivera",
+                "pages": [
+                  "people/engineering/jordan-rivera/current-work",
+                  "people/engineering/jordan-rivera/past-work",
+                  "people/engineering/jordan-rivera/performance-reviews"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Marketing",
+            "pages": [
+              "people/marketing/overview",
+              {
+                "group": "Avery Chen",
+                "pages": [
+                  "people/marketing/avery-chen/current-work",
+                  "people/marketing/avery-chen/past-work",
+                  "people/marketing/avery-chen/performance-reviews"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Design",
+            "pages": [
+              "people/design/overview",
+              {
+                "group": "Sam Taylor",
+                "pages": [
+                  "people/design/sam-taylor/current-work",
+                  "people/design/sam-taylor/past-work",
+                  "people/design/sam-taylor/performance-reviews"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Product",
+            "pages": [
+              "people/product/overview",
+              {
+                "group": "Priya Nair",
+                "pages": [
+                  "people/product/priya-nair/current-work",
+                  "people/product/priya-nair/past-work",
+                  "people/product/priya-nair/performance-reviews"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Sales",
+            "pages": [
+              "people/sales/overview",
+              {
+                "group": "Diego Morales",
+                "pages": [
+                  "people/sales/diego-morales/current-work",
+                  "people/sales/diego-morales/past-work",
+                  "people/sales/diego-morales/performance-reviews"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "people/operations/overview",
+              {
+                "group": "Morgan Lee",
+                "pages": [
+                  "people/operations/morgan-lee/current-work",
+                  "people/operations/morgan-lee/past-work",
+                  "people/operations/morgan-lee/performance-reviews"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "people/support/overview",
+              {
+                "group": "Riley Kim",
+                "pages": [
+                  "people/support/riley-kim/current-work",
+                  "people/support/riley-kim/past-work",
+                  "people/support/riley-kim/performance-reviews"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Recruiting",
+            "pages": [
+              "people/recruiting/overview",
+              {
+                "group": "Taylor Brooks",
+                "pages": [
+                  "people/recruiting/taylor-brooks/current-work",
+                  "people/recruiting/taylor-brooks/past-work",
+                  "people/recruiting/taylor-brooks/performance-reviews"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "icon": "folder-open",
+        "groups": [
+          {
+            "group": "Human Resources",
+            "pages": [
+              "resources/human-resources/overview",
+              "resources/human-resources/benefits",
+              "resources/human-resources/payroll",
+              "resources/human-resources/time-off-policy",
+              "resources/human-resources/policies"
+            ]
+          },
+          {
+            "group": "Office Resources",
+            "pages": [
+              "resources/office-resources/overview",
+              "resources/office-resources/facilities",
+              "resources/office-resources/equipment",
+              "resources/office-resources/software-and-access"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Archive",
+        "icon": "box-archive",
+        "menu": [
+          {
+            "item": "General",
+            "icon": "house",
+            "pages": ["archive/general/overview"]
+          },
+          {
+            "item": "Company Direction",
+            "icon": "compass",
+            "pages": ["archive/company-direction/overview"]
+          },
+          {
+            "item": "Departments",
+            "icon": "users",
+            "pages": ["archive/departments/overview"]
+          },
+          {
+            "item": "People",
+            "icon": "address-book",
+            "pages": ["archive/people/overview"]
+          },
+          {
+            "item": "Resources",
+            "icon": "folder-open",
+            "pages": ["archive/resources/overview"]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Ask @brain",
+          "href": "https://slack.com",
+          "icon": "slack"
+        },
+        {
+          "anchor": "Mintlify Docs",
+          "href": "https://mintlify.com/docs",
+          "icon": "book-open-cover"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Ask @brain on Slack",
+        "href": "https://slack.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Edit this Brain",
+      "href": "https://app.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}
