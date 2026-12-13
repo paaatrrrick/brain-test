@@ -36,6 +36,12 @@ mint dev
 
 View your local preview at `http://localhost:3000`.
 
+Before pushing, check for broken internal links:
+
+```bash
+mint broken-links
+```
+
 ## Publishing changes
 
 Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app). Changes deploy to production automatically after pushing to the default branch.
